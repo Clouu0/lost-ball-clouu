@@ -1,0 +1,7 @@
+echo "# lost-ball-clouu" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Clouu0/lost-ball-clouu.git
+git push -u origin main
